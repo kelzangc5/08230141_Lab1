@@ -1,0 +1,228 @@
+/* Reset + fonts */
+body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    background: #fff;
+    color: #333;
+}
+
+/* Topbar */
+.topbar {
+    background: #5888b9; /* Blue */
+    color: #fff;
+    padding: 12px 0;
+    width: 100%;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    margin: 0;
+    padding: 0;
+    font-size: 15px;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.nav-links li a:hover {
+    text-decoration: underline;
+}
+
+/* Main Navigation */
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    padding: 20px 60px;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    height: 120px; /* bigger logo */
+    width: auto;
+}
+
+.nav-sections {
+    display: flex;
+    gap: 2em;
+}
+
+.nav-section {
+    text-align: center;
+}
+
+.nav-section a {
+    display: block;
+    font-weight: bold;
+    color: #000;
+    text-decoration: none;
+    margin-bottom: 5px;
+}
+
+.nav-section p {
+    font-size: 0.8em;
+    color: #555;
+    margin: 0;
+}
+
+.btn-red {
+    background: #e74c3c;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Page Title */
+.page-title {
+    background: #040405; /* dark blue rectangle */
+    color: white;
+    text-align: center;
+    padding: 100px;
+    margin: 0;
+    font-size: 1.5em;
+    font-weight: 700;
+}
+/* Black rectangle container */
+.black-box {
+    background-color: black;   /* Black background */
+    padding: 50px 70px;        /* Space inside the box */
+    display: flex;     /* Wraps around content */
+   
+}
+
+/* Red line before text */
+.line-before {
+    display: flex;             /* Align line and text */
+    align-items: center;
+    color: white;              /* Text color */
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.line-before::before {
+    content: "";               /* Empty content for the line */
+    display: inline-block;
+    width: 4px;                /* Line thickness */
+    height: 30px;              /* Line height */
+    background-color: red;     /* Line color */
+    margin-right: 15px;        /* Space between line and text */
+}
+
+
+/* Breadcrumb */
+.breadcrumb {
+    padding: 10px 60px;
+    font-size: 0.9em;
+    background: #f5f5f5;
+}
+
+.breadcrumb a {
+    color: #1565c0;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+/* Content Wrapper */
+.content-wrapper {
+    display: flex;
+    gap: 2em;
+    padding: 20px 60px;
+}
+
+/* Left Column - Programmes */
+.programmes-content {
+    flex: 3;
+}
+
+.programme-category h2 {
+    color: #1565c0;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #1565c0;
+    padding-bottom: 5px;
+}
+
+.programme-category ul {
+    list-style: none;
+    padding: 0;
+}
+
+.programme-category ul li {
+    margin: 8px 0;
+}
+
+.programme-category ul li a {
+    color: #333;
+    text-decoration: none;
+}
+
+.programme-category ul li a:hover {
+    color: #1565c0;
+    text-decoration: underline;
+}
+
+/* Sidebar */
+aside {
+    flex: 1;
+    background: #f9f9f9;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+aside h3 {
+    margin-top: 0;
+    color: #1565c0;
+    font-size: 1em;
+    border-bottom: 2px solid #1565c0;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+aside ul {
+    list-style: none;
+    padding: 0;
+}
+
+aside ul li {
+    margin-bottom: 6px;
+}
+
+/* Footer */
+.footer {
+    background: #000;
+    color: #fff;
+    padding: 10px 20px;
+    font-size: 0.9em;
+    text-align: left;
+}
+
+/* Banner */
+.banner {
+    background-color: #1565c0;  /* Blue rectangle */
+    color: white;               /* White text */
+    text-align: center;         /* Center the text */
+    padding: 10px;              /* Space inside the rectangle */
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+footer {
+    background-color: black;      /* Black rectangle */
+    color: white;                 /* White text */
+    text-align: center;           /* Center the text */
+    padding: 15px 0;              /* Top and bottom padding */
+    font-size: 14px;              /* Font size */
+    font-weight: bold;            /* Optional: make it bold */
+}
